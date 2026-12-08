@@ -6,9 +6,9 @@
 <a href="https://github.com/sudhanshu5669"><img src="assets/contributions.svg" width="100%" alt="Contribution heatmap"/></a>
 <a href="https://github.com/sudhanshu5669?tab=repositories"><img src="assets/projects.svg" width="100%" alt="Featured projects"/></a>
 <a href="https://github.com/Sudhanshu5669/Html5-Gamedev-Skill"><img src="assets/project-html5-gamedev-skill.svg" width="100%" alt="Html5-Gamedev-Skill — A Claude code skill to help you make html5 games with minimal effort"/></a>
+<a href="https://github.com/Sudhanshu5669/dev-story"><img src="assets/project-dev-story.svg" width="100%" alt="dev-story — Your AI agent keeps burning tokens, but do you learn anything? Devstory solves that and helps you become an engineer again."/></a>
 <a href="https://github.com/Sudhanshu5669/Windows-styled-Portfolio"><img src="assets/project-windows-styled-portfolio.svg" width="100%" alt="Windows-styled-Portfolio"/></a>
-<a href="https://github.com/Sudhanshu5669/dev-story"><img src="assets/project-dev-story.svg" width="100%" alt="dev-story"/></a>
-<a href="https://github.com/Sudhanshu5669/Faceless-YT"><img src="assets/project-faceless-yt.svg" width="100%" alt="Faceless-YT"/></a>
+<a href="https://github.com/Sudhanshu5669/Document-QnA-AI-app"><img src="assets/project-document-qna-ai-app.svg" width="100%" alt="Document-QnA-AI-app — A Document reader app that will read any document you pass to it and answer questions based on it. Implemented using LangChain."/></a>
 <a href="https://github.com/sudhanshu5669"><img src="assets/gh-stats.svg" width="49.9%" alt="GitHub stats and top languages"/></a><a href="https://leetcode.com/sudhanshu_5669/"><img src="assets/leetcode.svg" width="49.9%" alt="LeetCode — 185 solved"/></a>
 <a href="https://github.com/sudhanshu5669"><img src="assets/trophies.svg" width="49.9%" alt="Trophies"/></a><a href="mailto:bhartiyasudhanshu5669@gmail.com"><img src="assets/connect.svg" width="49.9%" alt="Let's connect"/></a>
 <a href="https://www.youtube.com/c/synthxx"><img src="assets/player.svg" width="100%" alt="SYNTHXX.AMP — synthxx — synthwave · lofi · game OSTs · new drops every week"/></a>
