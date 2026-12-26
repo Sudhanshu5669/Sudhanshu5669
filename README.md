@@ -8,7 +8,7 @@
 <a href="https://github.com/Sudhanshu5669/Html5-Gamedev-Skill"><img src="assets/project-html5-gamedev-skill.svg" width="100%" alt="Html5-Gamedev-Skill — A Claude code skill to help you make html5 games with minimal effort"/></a>
 <a href="https://github.com/Sudhanshu5669/dev-story"><img src="assets/project-dev-story.svg" width="100%" alt="dev-story — Your AI agent keeps burning tokens, but do you learn anything? Devstory solves that and helps you become an engineer again."/></a>
 <a href="https://github.com/Sudhanshu5669/Windows-styled-Portfolio"><img src="assets/project-windows-styled-portfolio.svg" width="100%" alt="Windows-styled-Portfolio"/></a>
-<a href="https://github.com/Sudhanshu5669/Agy-In-Firefox"><img src="assets/project-agy-in-firefox.svg" width="100%" alt="Agy-In-Firefox — Let agy (the Antigravity CLI) work in your own Firefox, in its own tab group. Unofficial."/></a>
+<a href="https://github.com/Sudhanshu5669/Acciojob-round-2"><img src="assets/project-acciojob-round-2.svg" width="100%" alt="Acciojob-round-2"/></a>
 <a href="https://github.com/sudhanshu5669"><img src="assets/gh-stats.svg" width="49.9%" alt="GitHub stats and top languages"/></a><a href="https://leetcode.com/sudhanshu_5669/"><img src="assets/leetcode.svg" width="49.9%" alt="LeetCode — 185 solved"/></a>
 <a href="https://github.com/sudhanshu5669"><img src="assets/trophies.svg" width="49.9%" alt="Trophies"/></a><a href="mailto:bhartiyasudhanshu5669@gmail.com"><img src="assets/connect.svg" width="49.9%" alt="Let's connect"/></a>
 <a href="https://www.youtube.com/c/synthxx"><img src="assets/player.svg" width="100%" alt="SYNTHXX.AMP — synthxx — synthwave · lofi · game OSTs · new drops every week"/></a>
